@@ -2,7 +2,7 @@
 
 First public release. Free fan-made Android launcher (unofficial, non-commercial).
 
-**Download:** `Aemeath-Living-Constellation-v6_9.apk` (4.7 MB, Android 10+)
+**Download:** `Aemeath.Constellation.Launcher.v6_9.apk` (4.7 MB, Android 10+)
 **SHA-256:** `639bd42236cf2aadc09e955de94808323af08bbbf86586e8d5f32ab3c9c98e1f`
 
 ## What's inside
