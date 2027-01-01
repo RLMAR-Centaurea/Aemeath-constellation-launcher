@@ -4,12 +4,12 @@
 
 A free, fan-made Android launcher + live wallpaper with a living game-UI home screen: Aemeath in the centre with layered idle animation and tap interactions, apps that open as constellations, and a tiny Pixel Aemeath wandering your app drawer.
 
-**[Download the latest APK](../../releases/latest)** · Android 10+ · 4.7 MB · free
+**[Download the latest APK](https://github.com/RLMAR-Centaurea/Aemeath-constellation-launcher/releases/latest)** · Android 10+ · 4.7 MB · free
 
 ## Features
 
 - **3 pages** — weather/calendar · living centre · DJ/music deck with Pocket Concert mode (glowstick seals included)
-- **Constellation folders** — 5 crystal dock folders bloom upward as irregular constellations; unlimited apps, bulk pin/unpin/move, rename folders and drawer tabs, add your own tabs
+- **Constellation folders** — 4 crystal dock folders bloom upward as irregular constellations (plus the middle drawer crystal); unlimited apps, bulk pin/unpin/move, rename folders and drawer tabs, add your own tabs
 - **Ad-free app drawer** with a wandering Pixel Aemeath who dodges your scroll (double-tap her)
 - **Clean Showcase mode** — hide all UI, pinch-zoom and pan, for screenshots
 - **Weather that follows the sky** — rain umbrella, sunset petals, night lantern; Hong Kong (HKO) or any world city (Open-Meteo), or Clean Sky Off
@@ -17,7 +17,7 @@ A free, fan-made Android launcher + live wallpaper with a living game-UI home sc
 
 ## First 60 seconds
 
-1. Install the APK (Android 10+), open the app — **Quick Start** is at the top.
+1. Install the APK (Android 10+), open the app — **Quick Start** is at the top. *(Because this is a free fan project not on Google Play, Android may ask you to allow installing from your browser/Files app — you can verify the APK against `SHA256SUMS.txt`.)*
 2. Tap **Preview Launcher** to try it, or **Set Default Home App** to make it your home screen. Switch back to your old launcher anytime in one tap.
 3. Outside Hong Kong? Pick your city under **Page 1 Weather** in Settings.
 4. **Tap** (or swipe up) a bottom crystal to open its constellation folder. **Hold** the middle crystal for the radial wheel and Clean Showcase.
